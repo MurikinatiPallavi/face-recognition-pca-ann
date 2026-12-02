@@ -13,6 +13,9 @@ A face recognition system that uses Principal Component Analysis (PCA) for featu
 |---|---|
 | 80 (best) | 71.67% |
 
+![Accuracy vs number of components](accuracy_vs_k.png)
+![Eigenfaces](eigenfaces.png)
+
 ## Tech stack
 Python, NumPy, scikit-learn (MLPClassifier)
 
